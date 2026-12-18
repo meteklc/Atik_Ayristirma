@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+env/
+.venv/
+
+# Veri seti (kagglehub ile indiriliyor)
+data/
+dataset/
+
+# Office geçici dosyaları
+~$*
+
+# Gizli bilgiler
+.env
+kaggle.json
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
